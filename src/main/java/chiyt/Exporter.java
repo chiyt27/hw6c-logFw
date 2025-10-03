@@ -1,5 +1,5 @@
 package chiyt;
 
-public class Exporter {
-
+public interface Exporter {
+    void export(String formattedMessage);
 }

@@ -1,26 +1,23 @@
 package chiyt;
 
 public class AI {
-    // 取得 "app.game.ai" 日誌器，名為 log 屬性
-    var log = getLogger("app.game.ai");
-    var name;
+    private final Logger log = LogManager.getLogger("app.game.ai");
+    private final String name;
 
-    // constructor
-    AI(name) {
+    public AI(String name) {
         this.name = name;
     }
 
-    // 模擬 AI 決策，請日誌器撰寫日誌訊息，並做適當的訊息分級。
-    makeDecision() {
-        log.trace("{name} starts making decisions...");
+    public void makeDecision() {
+        log.trace(name + " starts making decisions...");
 
-        log.warn("{name} decides to give up.");
+        log.warn(name + " decides to give up.");
         log.error("Something goes wrong when AI gives up.");
 
-        log.trace("{name} completes its decision.");
+        log.trace(name + " completes its decision.");
     }
 
-    getName() {
+    public String getName() {
         return name;
     }
 }
